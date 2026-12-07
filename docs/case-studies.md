@@ -8,6 +8,8 @@
 
 **Verification** — Production showed only the intended catalogue and search results. Firefox checks measured sidebar and control geometry at five widths. Recovery remained available for archived records while retired mutation endpoints returned unavailable.
 
+**Retained workflows** — CodeLens opens a local source analysis workbench for single-file snippets. Its security findings are leads for manual review. The earlier portfolio also documented a threat intelligence feed dashboard. The retained Command Centre provides cached briefings, threat feeds and source freshness for analyst review.
+
 ## 2. Collect infrastructure health with least privilege
 
 **Problem** — Useful visibility into virtualisation resources did not require management or console access.
@@ -24,6 +26,8 @@
 
 **Verification** — Ran scoring fixtures and the practical workspace tests. Compared CVSS 4.0 with the FIRST reference calculator and validation data. Checked invalid vectors, planning outputs and exports.
 
+**Topology simulation** — The toolkit retains access to the NetLab browser simulator and its saved topologies. The simulator lets users explore network paths without changing physical infrastructure.
+
 ## 4. Make a scoped database security change
 
 **Problem** — A separate study application's PostgreSQL port was published more broadly than its host-run client needed.
@@ -34,7 +38,9 @@
 
 ## 5. Document authorised lab and detection work
 
-BREACH//LAB is documented separately as a self-hosted training range. Historical lab material covers Active Directory, Windows telemetry and Splunk setup. This portfolio uses those records as context for an engineering workflow: identify the expected event, check ingestion and timestamps, compare the observation with the proposed detection, and record prerequisites and gaps. It makes no claims about detection coverage, offensive outcomes or third-party ownership where public-safe test evidence has not been prepared.
+BREACH//LAB is a self-hosted training range. Historical records document forwarding selected Linux lab telemetry to Splunk, alongside separate Active Directory and Windows telemetry setup. The investigation workflow starts with an expected event, checks ingestion and timestamps, and compares the observation with the proposed detection. These records support telemetry and setup claims. Detection coverage remains unverified.
+
+**Operational lesson** — Use explicit startup and shutdown controls for training workloads. Verify network isolation with boundary checks and confirm telemetry delivery with a fresh event. Each check answers a different operational question.
 
 ## 6. Recover a template and provision DRACARYS
 
